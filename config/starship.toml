@@ -1,0 +1,82 @@
+# ── Format ───────────────────────────────────────
+format = """
+$username\
+$hostname\
+$directory\
+$git_branch\
+$git_status\
+$nodejs\
+$python\
+$rust\
+$golang\
+$docker_context\
+$fill\
+$cmd_duration\
+$line_break\
+$character\
+"""
+
+# ── Prompt chars ─────────────────────────────────
+[character]
+success_symbol = "[❯](green)"
+error_symbol   = "[❯](red)"
+
+# ── User / Host ──────────────────────────────────
+[username]
+style_user = "white bold"
+show_always = true
+
+[hostname]
+ssh_only = false
+style = "#7aa2f7 bold"
+
+# ── Directory ────────────────────────────────────
+[directory]
+style = "#bb9af7"
+truncation_length = 5
+truncate_to_repo = true
+
+# ── Git ──────────────────────────────────────────
+[git_branch]
+style = "#9ece6a"
+format = "[$branch]($style) "
+
+[git_status]
+style = "#e0af68"
+format = '[$all_status$ahead_behind]($style)'
+
+# ── Runtimes ─────────────────────────────────────
+[nodejs]
+style = "#9ece6a"
+format = "[ $version](bold #c0caf5)"
+
+[python]
+style = "#7dcfff"
+format = "[ $virtualenv$version](bold #c0caf5)"
+
+[rust]
+style = "#e0af68"
+format = "[ $version](bold #c0caf5)"
+
+[golang]
+style = "#7dcfff"
+format = "[ $version](bold #c0caf5)"
+
+# ── Docker ───────────────────────────────────────
+[docker_context]
+style = "#7aa2f7"
+format = "[ $context](bold #c0caf5)"
+only_with_files = true
+
+# ── Cmd duration ─────────────────────────────────
+[cmd_duration]
+style = "white"
+min_time = 2000
+format = "took [$duration]($style)"
+
+# ── Misc ─────────────────────────────────────────
+[fill]
+symbol = " "
+
+[line_break]
+disabled = false

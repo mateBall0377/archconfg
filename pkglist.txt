@@ -1,0 +1,150 @@
+# ============================================================
+# Arch Linux Developer Workstation — Package List
+# ============================================================
+
+# --- Display server & compositor ---
+hyprland
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+polkit-kde-agent
+qt5-wayland
+qt6-wayland
+
+# --- Audio ---
+pipewire
+pipewire-pulse
+pipewire-alsa
+pipewire-jack
+wireplumber
+pavucontrol
+
+# --- Network & Bluetooth ---
+networkmanager
+bluez
+bluez-utils
+
+# --- Bar / Launcher / Notifications ---
+waybar
+wofi
+dunst
+
+# --- Wallpaper & Lock ---
+swww
+hyprlock
+hypridle
+
+# --- Screenshots & Clipboard ---
+grim
+slurp
+swappy
+wl-clipboard
+cliphist
+
+# --- Media control ---
+playerctl
+
+# --- Terminal ---
+kitty
+
+# --- Shell ---
+zsh
+zsh-syntax-highlighting
+zsh-autosuggestions
+starship
+
+# --- Fonts ---
+ttf-jetbrains-mono-nerd
+ttf-firacode-nerd
+noto-fonts-emoji
+noto-fonts-cjk
+noto-fonts
+
+# --- Build tools ---
+cmake
+gcc
+make
+clang
+gdb
+lldb
+
+# --- Python ---
+python
+python-pip
+python-virtualenv
+
+# --- Node.js ---
+nodejs
+npm
+
+# --- Containers ---
+docker
+docker-compose
+
+# --- Rust & Go ---
+rustup
+go
+
+# --- Editor ---
+neovim
+git-lfs
+github-cli
+
+# --- CLI tools ---
+fzf
+ripgrep
+fd
+bat
+eza
+htop
+btop
+fastfetch
+
+# --- Browser ---
+firefox
+
+# --- Messaging ---
+telegram-desktop
+
+# --- VPN ---
+v2ray
+
+# --- Gaming ---
+steam
+lutris
+wine
+wine-mono
+wine-gecko
+gamemode
+mangohud
+vulkan-tools
+lib32-vulkan-tools
+
+# --- Media ---
+mpv
+gimp
+obs-studio
+
+# --- File manager ---
+nautilus
+gvfs
+
+# --- Archives ---
+unzip
+unrar
+p7zip
+
+# --- Misc ---
+brightnessctl
+
+# --- GPU drivers (auto-detected by install.sh) ---
+# NVIDIA: nvidia nvidia-utils nvidia-settings lib32-nvidia-utils nvidia-dkms
+# AMD:    mesa lib32-mesa vulkan-radeon lib32-vulkan-radeon xf86-video-amdgpu
+# Intel:  mesa lib32-mesa vulkan-intel  lib32-vulkan-intel  xf86-video-intel
+
+# ============================================================
+# AUR packages
+# ============================================================
+# visual-studio-code-bin
+# wlogout
+# nwg-look
+# nekoray
